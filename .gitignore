@@ -47,3 +47,6 @@ config.bat
 .env.production
 .env.development
 .env.*.local
+
+# Environment variables & secrets (added by GitHub Guardian)
+.env.*
